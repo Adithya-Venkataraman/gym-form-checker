@@ -12,6 +12,8 @@ from app.core.database import init_db
 from app.api import video, exercises, history, auth, health
 
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     """Startup / shutdown lifecycle."""
